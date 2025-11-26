@@ -17,8 +17,8 @@ You must have **Python 3.13** and the **pip** package installer installed on you
 1.  **Clone the Repository**
 
     ```bash
-    git clone [https://github.com/your-username/your-project-name.git](https://github.com/your-username/your-project-name.git)
-    cd your-project-name
+    git clone https://github.com/markangelogallardo/csc172-assignment-1-gallardo.git
+    cd csc172-assignment-1-gallardo
     ```
 
 2.  **Create a Virtual Environment (Recommended)**
@@ -33,7 +33,7 @@ You must have **Python 3.13** and the **pip** package installer installed on you
     source venv/bin/activate 
 
     # Activate the environment (Windows - Command Prompt)
-    # venv\Scripts\activate
+    venv\Scripts\activate
     ```
 
     > 💡 *Note: You will see `(venv)` prepended to your command prompt when the environment is active.*
